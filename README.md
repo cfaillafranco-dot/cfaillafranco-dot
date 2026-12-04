@@ -1,4 +1,4 @@
-## Olá, me Chamo Caio Failla Franco 👋
+## Olá, me Chamo Caio Failla Franco !
 
 - 💻 Hoje atuo com Front-End
 - 📖 Estou estudando JavaScript
